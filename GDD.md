@@ -14,6 +14,9 @@ short summary
 8. Further Topics and Details
 
 ## 1. Story
+
+MIA
+
 ## 2. Characters
 ## 3. Environment
 ## 4. Art and Sound
