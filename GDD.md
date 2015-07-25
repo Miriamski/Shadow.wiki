@@ -2,7 +2,7 @@
 
 ## Short
 short summary
-***
+___
 
 ## Content
 1. Story
