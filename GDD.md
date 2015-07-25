@@ -24,7 +24,7 @@ MIA
 ## 6. Controls
 ## 7. Unique Selling Point
 ## 8. Further Topics and Details
-* Screens
-* Objects
-* Style Guide
-* How to use Git, Wiki, Issue Tracker
+* [Screens](Screens)
+* [Objects](objects)
+* [Style Guide](Style Guide)
+* [How to use Git, Wiki, Issue Tracker](HowTo)
